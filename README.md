@@ -19,6 +19,8 @@ A modern, responsive weather application built with React and Vite that provides
 
 ## 🚀 Demo
 
+![Weather App Screenshot](src/assets/Screenshot-myapp.png)
+
 Search for any city to see current weather conditions and forecasts, or use your device's location for automatic weather updates.
 
 ## 🛠️ Built With
